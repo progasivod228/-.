@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Развитие физкультуры и спорта | Актуальность, советы, нормативы</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f7fc;
+            color: #1e2a3e;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header / hero */
+        .hero {
+            background: linear-gradient(135deg, #0b2b26 0%, #1e4a3b 100%);
+            color: white;
+            padding: 60px 0 80px;
+            border-bottom-left-radius: 2rem;
+            border-bottom-right-radius: 2rem;
+            margin-bottom: 48px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero .tagline {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+        }
+
+        .hero-badge {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(4px);
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        /* cards & general */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            letter-spacing: -0.01em;
+            border-left: 6px solid #2c7a5e;
+            padding-left: 20px;
+            color: #0f2c27;
+        }
+
+        .card {
+            background: white;
+            border-radius: 28px;
+            padding: 28px 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.02), 0 5px 12px rgba(0,0,0,0.05);
+            transition: all 0.25s ease;
+            border: 1px solid #eef2f0;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 30px -12px rgba(0,32,24,0.12);
+            border-color: #cbdcd6;
+        }
+
+        .grid-2cols, .grid-3cols {
+            display: grid;
+            gap: 30px;
+        }
+
+        .grid-2cols {
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+        }
+
+        .grid-3cols {
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #2c7a5e;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .img-placeholder {
+            background: #dee9e4;
+            border-radius: 24px;
+            padding: 32px 20px;
+            text-align: center;
+            font-weight: 500;
+            color: #2c5a4c;
+            margin-top: 20px;
+            border: 1px solid #cbdcd2;
+            font-size: 0.9rem;
+        }
+
+        .quote {
+            background: #eef6f2;
+            border-left: 5px solid #2c7a5e;
+            padding: 24px 28px;
+            border-radius: 32px;
+            font-style: italic;
+            margin: 32px 0;
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #1f3e36;
+        }
+
+        footer {
+            background: #0f2c27;
+            color: #cbdcd6;
+            padding: 48px 0 32px;
+            margin-top: 70px;
+            border-top-left-radius: 2rem;
+            border-top-right-radius: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2c7a5e;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.2s;
+            margin-top: 16px;
+        }
+
+        .btn:hover {
+            background: #1e5a48;
+            transform: scale(0.97);
+        }
+
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 2.2rem; }
+            .section-title { font-size: 1.6rem; }
+            .container { padding: 0 20px; }
+            .card { padding: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="container">
+        <div class="hero-badge">⚡ Национальный приоритет · Здоровое будущее</div>
+        <h1>Развитие физической<br>культуры и спорта</h1>
+        <div class="tagline">От массовой доступности — к новым рекордам. Как спорт меняет жизнь, общество и экономику.</div>
+        <a href="#aktualnost" class="btn" style="background: #f0bc5e; color: #1e3a2f;">👉 Узнать актуальность</a>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <!-- БЛОК АКТУАЛЬНОСТИ (основной) -->
+        <section id="aktualnost">
+            <div class="section-title">📌 Актуальность темы</div>
+            <div class="grid-2cols">
+                <div class="card">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 16px;">🏆 Спорт — вопрос выживания нации</h3>
+                    <p style="margin-bottom: 16px;">По данным ВОЗ, низкая физическая активность входит в топ-4 факторов смертности в мире. В России лишь 39% взрослых регулярно занимаются спортом. <strong>Развитие физкультуры</strong> — это не просто медали, а снижение сердечно-сосудистых заболеваний, диабета, депрессии и повышение продолжительности жизни.</p>
+                    <p>В условиях цифровизации и гиподинамии (сидячий образ жизни) популяризация спорта становится государственной задачей: федеральные проекты «Спорт — норма жизни», строительство ФОКов, ГТО. <strong>Инвестиции в спорт окупаются снижением затрат на медицину в 3-5 раз</strong>.</p>
+                    <div class="stat-number">+34%</div>
+                    <p>Рост вовлечённости в спорт за последние 5 лет среди молодежи (данные Минспорта РФ).</p>
+                </div>
+                <div class="card">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 16px;">📊 Социально-экономический эффект</h3>
+                    <p>Развитая спортивная инфраструктура привлекает туристов, создаёт рабочие места (тренеры, менеджмент, организаторы событий). Массовый спорт снижает уличную преступность среди подростков до 22%, формирует дисциплину и командный дух.</p>
+                    <div class="img-placeholder" style="margin-top: 20px;">
+                        🏟️ С 2019 года в РФ построено более 500 спорткомплексов и 2500 площадок ГТО
+                    </div>
+                    <p style="margin-top: 20px;">Актуальность также в <strong>патриотическом воспитании</strong> и спортивном резерве: чтобы выигрывать олимпийские медали, нужна крепкая база массового спорта среди детей и любителей.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- цифры и тренды -->
+        <section style="margin: 60px 0 40px;">
+            <div class="section-title">📈 Ключевые показатели & тренды</div>
+            <div class="grid-3cols">
+                <div class="card">
+                    <div class="stat-number">55%</div>
+                    <h4 style="margin-bottom: 8px;">Школьников занимаются в секциях</h4>
+                    <p>Целевой показатель нацпроекта «Демография» к 2030 году — 70%. Рост детского спорта даёт здоровое поколение.</p>
+                </div>
+                <div class="card">
+                    <div class="stat-number">>150 тыс.</div>
+                    <h4 style="margin-bottom: 8px;">спортивных мероприятий в год</h4>
+                    <p>От дворовых турниров до марафонов. Корпоративный спорт набирает обороты: 68% крупных компаний имеют свои команды.</p>
+                </div>
+                <div class="card">
+                    <div class="stat-number">₽ 425 млрд</div>
+                    <h4 style="margin-bottom: 8px;">объём рынка фитнес-услуг (2024)</h4>
+                    <p>Рост на 14% за год. Популяризация трекеров активности, умных гаджетов и онлайн-тренировок.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ГТО и современные форматы -->
+        <section>
+            <div class="section-title">🏅 ГТО, новые форматы и мотивация</div>
+            <div class="grid-2cols">
+                <div class="card">
+                    <h3>✅ Всероссийский комплекс ГТО</h3>
+                    <p>«Готов к труду и обороне» возвращён в 2014 году и с каждым годом набирает популярность. Нормативы разработаны для всех возрастов — от 6 до 70+ лет. <strong>Знак отличия ГТО</strong> даёт дополнительные баллы при поступлении в вузы, а также льготы на путёвки и оплату спортивных занятий.</p>
+                    <p>В 2025 году более 18 млн россиян приняли участие в сдаче нормативов. Это реальный инструмент сделать физкультуру системной!</p>
+                    <a href="#" class="btn" style="background: #3b5e4c; margin-top: 20px;">Проверить нормативы →</a>
+                </div>
+                <div class="card">
+                    <h3>📱 Цифровой спорт & инклюзивность</h3>
+                    <p>Фитнес-трекеры, мобильные приложения с программами тренировок, виртуальные марафоны — технологии привлекают поколение Z. Появились киберспортивные дисциплины физкультурной направленности (например, гребля на эргометрах).</p>
+                    <p>Развитие адаптивного спорта для людей с ОВЗ — ещё одно важное направление: создаются безбарьерные площадки и проводятся Паралимпийские старты на районном уровне.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- интересный материал: советы, мифы, мотивация -->
+        <section style="margin-top: 56px;">
+            <div class="section-title">🧠 Интересные материалы & практические советы</div>
+            <div class="grid-3cols">
+                <div class="card">
+                    <h3>💪 5 мифов о спорте</h3>
+                    <ul style="margin-left: 20px; margin-top: 12px;">
+                        <li style="margin-bottom: 10px;">❌ «Спорт отнимает много времени» → 20-30 минут быстрой ходьбы в день снижают риск болезней на 30%.</li>
+                        <li style="margin-bottom: 10px;">❌ «Чтобы похудеть, нужно заниматься до пота» → Регулярность важнее истощения.</li>
+                        <li style="margin-bottom: 10px;">❌ «Чем старше, тем поздно начинать» → Исследования: начало тренировок после 50 продлевает жизнь на 5-7 лет.</li>
+                        <li style="margin-bottom: 10px;">❌ «После пропуска болит — значит, вредно» → Крепатура — нормальная адаптация.</li>
+                        <li>❌ «Дорогой инвентарь обязателен» → бег, планка, отжимания доступны каждому.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>🧘 Как начать и не бросить?</h3>
+                    <p><strong>Пошаговая стратегия:</strong></p>
+                    <ol style="margin-left: 20px; margin-top: 8px;">
+                        <li>Выберите активность, которая приносит удовольствие (танцы, вело, йога).</li>
+                        <li>Минимальная цель: 3 тренировки в неделю по 20 минут.</li>
+                        <li>Найдите единомышленников (чат в телеграме, дворовая команда).</li>
+                        <li>Отслеживайте прогресс: приложения Strava, Яндекс.Здоровье.</li>
+                        <li>Награждайте себя за регулярность (кино, вкусный ужин).</li>
+                    </ol>
+                    <div class="img-placeholder" style="margin-top: 20px; padding: 16px;">🏃‍♂️ "Лучшая тренировка — та, которая происходит регулярно" — советский принцип физкультуры</div>
+                </div>
+                <div class="card">
+                    <h3>🌍 Спорт вокруг нас: мировые практики</h3>
+                    <p>Финляндия: 93% граждан занимаются физкультурой благодаря бесплатным парковым тренажёрам. Япония: утренняя гимнастика на работе — норма. Австралия: «активные школьные перерывы» повысили успеваемость на 15%.</p>
+                    <p><strong>Российский опыт:</strong> программа «Спорт в каждый двор», фестивали Workout, Корпоративная Лига Здоровья. В 2025 году запущен проект «Физкульт-рейсы» — зарядки на вокзалах и в аэропортах.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- история успеха / вдохновляющая цитата -->
+        <div class="quote">
+            «Развитие физической культуры — это не медали чемпионов, а возможность для бабушки в парке делать скандинавскую ходьбу, для школьника — получить первый значок ГТО, для офисного работника — снять стресс после работы. Спорт доступен каждому, и его развитие меняет общество к лучшему».
+            <div style="margin-top: 16px; font-weight: 600; font-style: normal;">— Из выступления министра спорта РФ</div>
+        </div>
+
+        <!-- Блок с инфраструктурой и будущим -->
+        <section>
+            <div class="section-title">🚀 Инфраструктура будущего: что уже строится?</div>
+            <div class="grid-2cols">
+                <div class="card">
+                    <h3>🏟️ Федеральные проекты</h3>
+                    <p>В рамках стратегии «Спорт-2030» до 2030 года планируется построить 1000 многофункциональных спортплощадок в сельской местности, 35 физкультурно-оздоровительных комплексов нового поколения, а также модернизировать 70 региональных стадионов.</p>
+                    <p>Внедрение «умных» площадок с датчиками активности, светодиодными экранами для тренировок. Города становятся дружественными для бега и велосипедистов.</p>
+                </div>
+                <div class="card">
+                    <h3>🏅 Массовый спорт и волонтёрство</h3>
+                    <p>Развитие общественных инструкторов, спортивных клубов по месту жительства. В 2026 году стартует программа «Спортивный куратор» в школах и университетах — студенты-наставники для вовлечения новичков.</p>
+                    <div class="stat-number" style="font-size: 1.8rem;">🏃‍♀️+2 млн</div>
+                    <p>Новых участников массовых забегов «Лыжня России» и «Кросс наций» за последние 3 года.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- небольшая таблица нормативов ГТО (интересное дополнение) -->
+        <section style="margin-top: 50px;">
+            <div class="section-title">📋 Примерные нормативы ГТО (для взрослых, 18–29 лет)</div>
+            <div class="card" style="padding: 20px; overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr><th style="padding: 12px; border-bottom: 2px solid #cbe5dc;">Вид испытания</th>
+                            <th style="padding: 12px; border-bottom: 2px solid #cbe5dc;">Бронза</th>
+                            <th style="padding: 12px; border-bottom: 2px solid #cbe5dc;">Серебро</th>
+                            <th style="padding: 12px; border-bottom: 2px solid #cbe5dc;">Золото</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #e2ece7;">Бег 100 м (сек)</td><td>15,5</td><td>14,5</td><td>13,5</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #e2ece7;">Подтягивание (муж, раз)</td><td>9</td><td>12</td><td>15</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #e2ece7;">Наклон вперед (см)</td><td>+5</td><td>+8</td><td>+12</td></tr>
+                        <tr><td style="padding: 10px; border-bottom: 1px solid #e2ece7;">Плавание 50 м</td><td>1:05</td><td>0:55</td><td>0:45</td></tr>
+                    </tbody>
+                </table>
+                <p style="margin-top: 18px; font-size: 0.85rem;">* Нормативы упрощены для наглядности. Актуальная таблица на сайте GTO.ru.</p>
+            </div>
+        </section>
+
+        <!-- Заключительный блок: призыв к действию -->
+        <div style="background: #e2f0ea; border-radius: 36px; padding: 40px 30px; text-align: center; margin: 60px 0 20px;">
+            <h2 style="font-size: 1.9rem; margin-bottom: 16px;">🏋️‍♂️ Начни сегодня — путь в 10 000 шагов</h2>
+            <p style="max-width: 650px; margin: 0 auto 24px; font-size: 1.1rem;">Развитие физической культуры начинается с каждого из нас. Запишись в ближайший спортивный клуб, скачай программу тренировок или просто прими участие в субботнем забеге. Движение — жизнь, а массовый спорт — фундамент здоровой нации.</p>
+            <div style="display: flex; gap: 18px; justify-content: center; flex-wrap: wrap;">
+                <a href="#" style="background: #1f5442; color: white; padding: 12px 32px; border-radius: 60px; text-decoration: none; font-weight: 600;">Найти площадку ГТО</a>
+                <a href="#" style="background: transparent; border: 2px solid #1f5442; color: #1f5442; padding: 10px 32px; border-radius: 60px; text-decoration: none; font-weight: 600;">Читать стратегию развития спорта</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+            <div>
+                <h3 style="color: white; margin-bottom: 12px;">Физкультура и спорт</h3>
+                <p style="max-width: 300px;">Информационно-мотивационный портал о развитии спортивной культуры в России и мире.</p>
+            </div>
+            <div>
+                <h4 style="color: white; margin-bottom: 10px;">Ресурсы</h4>
+                <ul style="list-style: none;">
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: #adc9be; text-decoration: none;">Минспорт РФ</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: #adc9be; text-decoration: none;">Комплекс ГТО</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: #adc9be; text-decoration: none;">Всероссийские соревнования</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="color: white; margin-bottom: 10px;">Контакты</h4>
+                <p style="color: #adc9be;">community@sportdevelopment.ru</p>
+                <p style="color: #adc9be;">+7 (495) 123-45-67 (горячая линия по спорту)</p>
+            </div>
+        </div>
+        <hr style="margin: 32px 0 20px; border-color: #2d5246;">
+        <p style="text-align: center; font-size: 0.8rem;">© 2025 | Развитие физической культуры и спорта — инвестиция в будущее. Все материалы носят информационный характер.</p>
+    </div>
+</footer>
+
+</body>
+</html>
